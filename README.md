@@ -52,7 +52,7 @@ I'm on a journey to become a skilled software developer by learning new technolo
 
 | Certification | Institution | Status |
 |---|---|---|
-| Master Python | PUMO Technovation | ✅ Completed |
+| Master's in Python Full Stack | PUMO Technovation | ✅ Completed |
 | Linux | Surana College | ✅ Completed |
 | Basic Python | Surana College | ✅ Completed |
 | Additional Certifications | MCA Journey | 🔄 Upcoming |
