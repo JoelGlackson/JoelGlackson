@@ -186,7 +186,7 @@ A creative website designed to present videography-related content and visual wo
 <h3 align="center">CONTRIBUTION SNAKE</h3>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/JoelGlackson/JoelGlackson/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/JoelGlackson/JoelGlackson/refs/heads/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
 </p>
 
 <h2 align="center">◈ EDUCATION TIMELINE</h2>
